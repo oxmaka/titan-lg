@@ -14,19 +14,19 @@
         "id": "fr.oxmaka.titaniptv",
         "title": "Titan IPTV",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/45c9d8b46a0d8f7451a08b3f8969aea0965d37c7/icon.png",
-        "version": "0.1.4",
+        "version": "0.1.5",
         "type": "web",
-        "appDescription": "Essai 0.1.4 pour LG webOS 6. Catalogue et favoris sur la TV, saisie Xtream sur trois lignes et zapping optimisé. Aucun contenu fourni.",
+        "appDescription": "Essai 0.1.5 pour LG webOS 6. Recevez vos playlists avec Titan Manager et choisissez votre bibliothèque dans Sources. Chaque playlist garde ses favoris. Aucun contenu fourni.",
         "sourceUrl": "https://github.com/oxmaka/titan-lg",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/v0.1.4/fr.oxmaka.titaniptv_0.1.4_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/v0.1.5/fr.oxmaka.titaniptv_0.1.5_all.ipk",
         "ipkHash": {
-          "sha256": "5228cdc5fff1d225297d719b16218b6617cbe62efc0287f2a4d7314259ad1aa6"
+          "sha256": "e4295c6bdb17cfeb4bb51672758ad6a0e58a977eabe0799477f432161c76d0c2"
         },
-        "ipkSize": 352096
+        "ipkSize": 357044
       },
       "pool": "main",
-      "shortDescription": "Essai 0.1.4 pour LG webOS 6. Catalogue et favoris sur la TV, saisie Xtream sur trois lignes et zapping optimisé. Aucun contenu fourni."
+      "shortDescription": "Essai 0.1.5 pour LG webOS 6. Recevez vos playlists avec Titan Manager et choisissez votre bibliothèque dans Sources. Chaque playlist garde ses favoris. Aucun contenu fourni."
     }
   ]
 }

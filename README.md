@@ -1,16 +1,30 @@
 # Titan IPTV pour LG webOS
 
-Version d’essai **0.1.4** conçue pour webOS TV 6.x. Lecteur indépendant, sans abonnement ni playlist intégrés. Ce dépôt distribue le paquet d’essai et son catalogue Homebrew Channel.
+Version d’essai **0.1.5** conçue pour webOS TV 6.x. Lecteur indépendant, sans abonnement ni playlist intégrés. Ce dépôt distribue le paquet d’essai et son catalogue Homebrew Channel.
 
-## Mise à jour vers la version 0.1.4
+## Mise à jour vers la version 0.1.5
 
-Si Titan est déjà installé, ouvrez **Homebrew Channel → Titan IPTV → Update**. Vérifiez la version **0.1.4** avant de choisir **Launch**. Si la version précédente reste affichée, fermez Homebrew Channel et rouvrez-le quelques minutes plus tard. Conservez le dépôt existant.
+Si Titan est déjà installé, ouvrez **Homebrew Channel → Titan IPTV → Update**. Vérifiez la version **0.1.5** avant de choisir **Launch**. Si la version précédente reste affichée, fermez Homebrew Channel et rouvrez-le quelques minutes plus tard. Conservez le dépôt existant.
+
+### Recevoir une playlist avec Titan Manager
+
+Cette fonction est facultative. Vous pouvez continuer à utiliser les formulaires habituels et LG ThinQ.
+
+1. Sur la TV, ouvrez **Sources → Titan Manager → Associer cet appareil**. Le code à 10 chiffres reste valable cinq minutes.
+2. Sur un appareil de confiance, ouvrez votre panel privé Titan Manager. Choisissez **Associer une TV**, donnez un nom à la TV et saisissez le code. Gardez votre clé privée sur votre appareil de gestion.
+3. Vérifiez que les 6 chiffres sont identiques sur les deux écrans avant de confirmer l’association sur la TV.
+4. Dans le panel, sélectionnez cette TV et envoyez une playlist. Dans Titan, laissez l’application ouverte, hors lecture. Pour la recevoir immédiatement, utilisez **Sources → Titan Manager → Vérifier les demandes**.
+5. Contrôlez le nom et le fournisseur avant de choisir **Accepter**, **Refuser** ou **Plus tard**. Le panel peut aussi proposer de modifier, actualiser ou retirer ses propres playlists. Validez chaque demande sur la TV.
+
+Les commandes et les comptes rendus sont chiffrés entre le panel et la TV. Seules les listes reçues par cette association sont gérables à distance. **Dissocier cette TV** conserve les playlists et leurs favoris sur la TV. Ne communiquez vos codes d’association à personne.
 
 ### Retrouver la bibliothèque
 
-Après la mise à jour, importez votre playlist une fois. Les versions antérieures conservaient le catalogue et les favoris uniquement en mémoire. Les anciens favoris disparus à la fermeture devront être ajoutés de nouveau.
+Après une mise à jour depuis la version 0.1.4, la playlist locale et ses favoris restent disponibles si les données de l’application ont été conservées. Les versions antérieures à la 0.1.4 nécessitent un nouvel import.
 
-Attendez la fin de l’enregistrement avant de quitter. À la prochaine ouverture, Titan charge la bibliothèque de cette TV sans relancer le téléchargement du catalogue. Vous retrouvez les favoris et les catégories choisies. Dans **Sources**, utilisez **Actualiser la playlist** pour récupérer les nouveautés ou **Oublier la playlist** pour effacer les accès, le catalogue et les favoris. Un autre abonnement remplace cette bibliothèque.
+Si vous avez reçu une playlist, ouvrez **Sources → Choisir une playlist** pour passer d’une bibliothèque à l’autre. Chaque liste garde son catalogue et ses favoris. Une saisie manuelle remplace uniquement la playlist locale.
+
+Attendez la fin de l’enregistrement avant de quitter. À la prochaine ouverture, Titan charge la dernière bibliothèque utilisée sans télécharger à nouveau le catalogue. Dans **Sources**, utilisez **Actualiser la playlist** pour récupérer les nouveautés ou **Oublier la playlist** pour effacer les accès, le catalogue et les favoris de la liste active.
 
 La sauvegarde est chiffrée localement. Toute personne pouvant ouvrir Titan sur cette TV peut utiliser la playlist. En cas d’espace insuffisant, Titan signale que la playlist est disponible uniquement pour cette session. Une mise à jour du système, une réinstallation ou un effacement des données locales peuvent nécessiter un nouvel import. Conservez vos accès en lieu sûr.
 
@@ -57,7 +71,7 @@ Si Titan reste bloqué, attendez dix secondes et notez le dernier élément visi
 https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json
 ```
 
-[Paquet IPK de la version 0.1.4](https://github.com/oxmaka/titan-lg/releases/download/v0.1.4/fr.oxmaka.titaniptv_0.1.4_all.ipk)
+[Paquet IPK de la version 0.1.5](https://github.com/oxmaka/titan-lg/releases/download/v0.1.5/fr.oxmaka.titaniptv_0.1.5_all.ipk)
 
 ## Premier essai
 
@@ -68,7 +82,7 @@ https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json
 
 ## Limites de l’essai
 
-L’identifiant d’installation utilisé avec la connexion par code reste sur la TV. Le fournisseur peut associer le compte à la TV. Les échanges HTTP circulent en clair. N’utilisez que des sources de confiance et ne partagez ni code, ni URL privée, ni identifiants dans un rapport de test.
+Lors de la connexion par code, Titan transmet l’identifiant d’installation au service d’activation. Le fournisseur peut associer le compte à la TV. Les échanges HTTP circulent en clair. N’utilisez que des sources de confiance et ne partagez ni code, ni URL privée, ni identifiants dans un rapport de test.
 
 Les essais automatisés sur PC utilisent un catalogue fictif et simulent le service webOS. La validation sur téléviseur et sur les flux réels reste à effectuer.
 
@@ -77,5 +91,5 @@ Les essais automatisés sur PC utilisent un catalogue fictif et simulent le serv
 L’empreinte SHA-256 du paquet est également renseignée dans le catalogue.
 
 ```text
-5228cdc5fff1d225297d719b16218b6617cbe62efc0287f2a4d7314259ad1aa6
+e4295c6bdb17cfeb4bb51672758ad6a0e58a977eabe0799477f432161c76d0c2
 ```
