@@ -14,19 +14,19 @@
         "id": "fr.oxmaka.titaniptv",
         "title": "Titan IPTV",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/45c9d8b46a0d8f7451a08b3f8969aea0965d37c7/icon.png",
-        "version": "0.1.2",
+        "version": "0.1.3",
         "type": "web",
-        "appDescription": "Essai 0.1.2 pour LG webOS 6. Test image et son hors ligne avec deux modes de lecture. Lecteur IPTV sans abonnement ni playlist intégrés.",
+        "appDescription": "Essai 0.1.3 pour LG webOS 6. Zapping en direct et saisie en un seul champ avec LG ThinQ. Aucun abonnement ni contenu fourni.",
         "sourceUrl": "https://github.com/oxmaka/titan-lg",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/v0.1.2/fr.oxmaka.titaniptv_0.1.2_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/v0.1.3/fr.oxmaka.titaniptv_0.1.3_all.ipk",
         "ipkHash": {
-          "sha256": "5859a193322adc8247cdcd51e03caf6f0ee013e0c729d397ea53522b714f4fc7"
+          "sha256": "1be1ba0c8b510c4d4a8a9965d4ef42f064463f9eefa9685b334d294bea02a04d"
         },
-        "ipkSize": 346962
+        "ipkSize": 348876
       },
       "pool": "main",
-      "shortDescription": "Essai 0.1.2 pour LG webOS 6. Test image et son hors ligne avec deux modes de lecture. Lecteur IPTV sans abonnement ni playlist intégrés."
+      "shortDescription": "Essai 0.1.3 pour LG webOS 6. Zapping en direct et saisie en un seul champ avec LG ThinQ. Aucun abonnement ni contenu fourni."
     }
   ]
 }

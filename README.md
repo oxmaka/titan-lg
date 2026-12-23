@@ -1,10 +1,25 @@
 # Titan IPTV pour LG webOS
 
-Version d’essai **0.1.2** conçue pour webOS TV 6.x. Lecteur indépendant, sans abonnement ni playlist intégrés. Ce dépôt distribue le paquet d’essai et son catalogue Homebrew Channel.
+Version d’essai **0.1.3** conçue pour webOS TV 6.x. Lecteur indépendant, sans abonnement ni playlist intégrés. Ce dépôt distribue le paquet d’essai et son catalogue Homebrew Channel.
 
-## Mise à jour vers la version 0.1.2
+## Mise à jour vers la version 0.1.3
 
-Si Titan est déjà installé, ouvrez **Homebrew Channel → Titan IPTV → Update**. Vérifiez la version **0.1.2** avant de choisir **Launch**. Si la version précédente reste affichée, fermez Homebrew Channel et rouvrez-le quelques minutes plus tard. Conservez le dépôt existant.
+Si Titan est déjà installé, ouvrez **Homebrew Channel → Titan IPTV → Update**. Vérifiez la version **0.1.3** avant de choisir **Launch**. Si la version précédente reste affichée, fermez Homebrew Channel et rouvrez-le quelques minutes plus tard. Conservez le dépôt existant.
+
+### Changer de chaîne
+
+Pendant le direct, **↑** passe à la chaîne suivante et **↓** à la précédente. Le zapping suit la liste sélectionnée et revient au début après la dernière chaîne. Titan reconnaît également **CH+** et **CH−** si le téléviseur les lui transmet. [LG précise que webOS peut réserver ces touches](https://forum.webostv.developer.lge.com/t/cannot-press-channel-up-down-to-trigger-an-event/18008).
+
+### Coller les accès depuis un téléphone
+
+1. Connectez la TV et le téléphone au même réseau Wi-Fi. [Associez le téléviseur dans LG ThinQ](https://www.lg.com/us/support/help-library/lg-tv-how-to-set-up-the-lg-thinq-app-on-your-lg-smart-tv-CT10000018-20152745625356) et ouvrez sa télécommande.
+2. Sur la TV, ouvrez **Titan IPTV → Sources → Depuis mon téléphone**. Sélectionnez le champ de saisie pour faire apparaître le clavier webOS. Si le clavier du téléphone ne s’ouvre pas, sélectionnez de nouveau le champ avec le pointeur et vérifiez que la télécommande ThinQ est active.
+3. Dans le clavier du téléphone, collez une seule ligne contenant votre **code numérique**, votre **lien M3U complet** ou vos **accès Xtream**. Pour Xtream, séparez les trois valeurs par un espace, par exemple **https://tv.example:8080 identifiant mot-de-passe**. Si une valeur contient un espace, séparez les champs par une barre verticale, par exemple **https://tv.example:8080 | identifiant | mot de passe**.
+4. Sur la TV, vérifiez le format reconnu. Pour un code, vérifiez aussi le serveur. Sélectionnez **Se connecter**. Pour renoncer, choisissez **Annuler**.
+
+La saisie est masquée dans Titan. Elle peut rester visible sur le téléphone ou dans son presse-papiers. Utilisez uniquement des appareils de confiance. La disponibilité du clavier mobile dépend de LG ThinQ et du téléviseur. Les formulaires habituels restent disponibles.
+
+### Test image et son
 
 Dans **Tester ma TV**, Titan lit les pistes vidéo et audio en mémoire. Si la TV refuse cette méthode, Titan essaie automatiquement le fichier MP4 local. Ces deux essais fonctionnent sans connexion au fournisseur.
 
@@ -24,14 +39,14 @@ Si Titan reste bloqué, attendez dix secondes et notez le dernier élément visi
 https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json
 ```
 
-[Paquet IPK de la version 0.1.2](https://github.com/oxmaka/titan-lg/releases/download/v0.1.2/fr.oxmaka.titaniptv_0.1.2_all.ipk)
+[Paquet IPK de la version 0.1.3](https://github.com/oxmaka/titan-lg/releases/download/v0.1.3/fr.oxmaka.titaniptv_0.1.3_all.ipk)
 
 ## Premier essai
 
 - Sur l’accueil, **Tester ma TV** lance une vidéo de huit secondes avec mouvement et deux notes, sans saisir d’identifiants. Utilisez OK pour mettre en pause ou reprendre, puis Retour pour revenir à l’accueil.
 - Dans **Test TV**, vérifiez que le service du catalogue est disponible. La lecture de la vidéo locale ne vérifie pas la compatibilité des flux du fournisseur.
 - Pour charger vos propres contenus, sélectionnez **Code IRON TV MAX**, **Xtream Codes** ou **Playlist M3U**. Pour le code, vérifiez l’adresse de votre serveur avant de confirmer l’activation. Les flux, le guide et le replay dépendent du fournisseur et des formats compatibles avec la TV.
-- Utilisez les flèches et OK pour naviguer. En direct, utilisez les touches de changement de chaîne ou les commandes du lecteur.
+- Utilisez les flèches et OK pour naviguer. En direct, utilisez les flèches haut et bas ou les commandes du lecteur.
 
 ## Limites de l’essai
 
@@ -44,5 +59,5 @@ Les essais automatisés sur PC utilisent un catalogue fictif et simulent le serv
 L’empreinte SHA-256 du paquet est également renseignée dans le catalogue.
 
 ```text
-5859a193322adc8247cdcd51e03caf6f0ee013e0c729d397ea53522b714f4fc7
+1be1ba0c8b510c4d4a8a9965d4ef42f064463f9eefa9685b334d294bea02a04d
 ```
