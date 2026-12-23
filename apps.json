@@ -9,11 +9,11 @@
     {
       "id": "fr.oxmaka.titaniptv",
       "title": "Titan IPTV",
-      "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/main/icon.png",
+      "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/45c9d8b46a0d8f7451a08b3f8969aea0965d37c7/icon.png",
       "manifest": {
         "id": "fr.oxmaka.titaniptv",
         "title": "Titan IPTV",
-        "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/main/icon.png",
+        "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/45c9d8b46a0d8f7451a08b3f8969aea0965d37c7/icon.png",
         "version": "0.1.0",
         "type": "web",
         "appDescription": "Lecteur IPTV pour LG webOS 6. Essai 0.1.0 avec test image et son, direct, films et séries. Aucun contenu fourni.",
