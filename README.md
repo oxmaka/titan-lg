@@ -1,12 +1,16 @@
 # Titan IPTV pour LG webOS
 
-Version d’essai **0.1.1** conçue pour webOS TV 6.x. Lecteur indépendant, sans abonnement ni playlist intégrés. Ce dépôt distribue le paquet d’essai et son catalogue Homebrew Channel.
+Version d’essai **0.1.2** conçue pour webOS TV 6.x. Lecteur indépendant, sans abonnement ni playlist intégrés. Ce dépôt distribue le paquet d’essai et son catalogue Homebrew Channel.
 
-## Mise à jour vers la version 0.1.1
+## Mise à jour vers la version 0.1.2
 
-Si Titan est déjà installé, ouvrez **Homebrew Channel → Titan IPTV → Update**. Vérifiez la version **0.1.1** avant de choisir **Launch**. Si la version précédente reste affichée, fermez Homebrew Channel et rouvrez-le quelques minutes plus tard. Conservez le dépôt existant.
+Si Titan est déjà installé, ouvrez **Homebrew Channel → Titan IPTV → Update**. Vérifiez la version **0.1.2** avant de choisir **Launch**. Si la version précédente reste affichée, fermez Homebrew Channel et rouvrez-le quelques minutes plus tard. Conservez le dépôt existant.
 
-Cette version corrige un cas où une taille d’écran indisponible au démarrage rendait le menu invisible. Le lecteur vidéo démarre uniquement à la demande. L’accueil fonctionne sans connexion au fournisseur.
+Dans **Tester ma TV**, Titan lit les pistes vidéo et audio en mémoire. Si la TV refuse cette méthode, Titan essaie automatiquement le fichier MP4 local. Ces deux essais fonctionnent sans connexion au fournisseur.
+
+Si la vidéo ne démarre pas, notez les deux codes de **Diagnostic TV**. Ils indiquent ce qui s’est produit lors de chaque essai. Vous pouvez quand même ajouter une playlist et vérifier la lecture de vos propres contenus.
+
+### Diagnostic au démarrage
 
 Si Titan reste bloqué, attendez dix secondes et notez le dernier élément visible avant de relancer. Il peut s’agir du logo Titan, du repère **W1**, **W2** ou **W3**, ou d’un écran entièrement noir. Si **Relancer** apparaît, appuyez sur **OK**.
 
@@ -20,7 +24,7 @@ Si Titan reste bloqué, attendez dix secondes et notez le dernier élément visi
 https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json
 ```
 
-[Paquet IPK de la version 0.1.1](https://github.com/oxmaka/titan-lg/releases/download/v0.1.1/fr.oxmaka.titaniptv_0.1.1_all.ipk)
+[Paquet IPK de la version 0.1.2](https://github.com/oxmaka/titan-lg/releases/download/v0.1.2/fr.oxmaka.titaniptv_0.1.2_all.ipk)
 
 ## Premier essai
 
@@ -40,5 +44,5 @@ Les essais automatisés sur PC utilisent un catalogue fictif et simulent le serv
 L’empreinte SHA-256 du paquet est également renseignée dans le catalogue.
 
 ```text
-17923e82b161cef9c0d3edaad7e1f359c0690089aa5a84b93bc87a9e01e5626e
+5859a193322adc8247cdcd51e03caf6f0ee013e0c729d397ea53522b714f4fc7
 ```

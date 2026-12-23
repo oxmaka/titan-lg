@@ -14,19 +14,19 @@
         "id": "fr.oxmaka.titaniptv",
         "title": "Titan IPTV",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/45c9d8b46a0d8f7451a08b3f8969aea0965d37c7/icon.png",
-        "version": "0.1.1",
+        "version": "0.1.2",
         "type": "web",
-        "appDescription": "Essai 0.1.1 pour LG webOS 6. Correctif de démarrage et diagnostic en cas d’écran noir. Lecteur IPTV sans abonnement ni playlist intégrés.",
+        "appDescription": "Essai 0.1.2 pour LG webOS 6. Test image et son hors ligne avec deux modes de lecture. Lecteur IPTV sans abonnement ni playlist intégrés.",
         "sourceUrl": "https://github.com/oxmaka/titan-lg",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/v0.1.1/fr.oxmaka.titaniptv_0.1.1_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/v0.1.2/fr.oxmaka.titaniptv_0.1.2_all.ipk",
         "ipkHash": {
-          "sha256": "17923e82b161cef9c0d3edaad7e1f359c0690089aa5a84b93bc87a9e01e5626e"
+          "sha256": "5859a193322adc8247cdcd51e03caf6f0ee013e0c729d397ea53522b714f4fc7"
         },
-        "ipkSize": 235762
+        "ipkSize": 346962
       },
       "pool": "main",
-      "shortDescription": "Essai 0.1.1 pour LG webOS 6. Correctif de démarrage et diagnostic en cas d’écran noir. Lecteur IPTV sans abonnement ni playlist intégrés."
+      "shortDescription": "Essai 0.1.2 pour LG webOS 6. Test image et son hors ligne avec deux modes de lecture. Lecteur IPTV sans abonnement ni playlist intégrés."
     }
   ]
 }
