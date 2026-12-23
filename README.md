@@ -1,10 +1,16 @@
 # Titan IPTV pour LG webOS
 
-Version d’essai **0.1.5** conçue pour webOS TV 6.x. Lecteur indépendant, sans abonnement ni playlist intégrés. Ce dépôt distribue le paquet d’essai et son catalogue Homebrew Channel.
+Version d’essai **0.1.6** conçue pour webOS TV 6.x. Lecteur indépendant, sans abonnement ni playlist intégrés. Ce dépôt distribue le paquet d’essai et son catalogue Homebrew Channel.
 
-## Mise à jour vers la version 0.1.5
+## Mise à jour vers la version 0.1.6
 
-Si Titan est déjà installé, ouvrez **Homebrew Channel → Titan IPTV → Update**. Vérifiez la version **0.1.5** avant de choisir **Launch**. Si la version précédente reste affichée, fermez Homebrew Channel et rouvrez-le quelques minutes plus tard. Conservez le dépôt existant.
+Si Titan est déjà installé, ouvrez **Homebrew Channel → Titan IPTV → Update**. Vérifiez la version **0.1.6** avant de choisir **Launch**. Si la version précédente reste affichée, fermez Homebrew Channel et rouvrez-le quelques minutes plus tard. Conservez le dépôt existant.
+
+### Correction de l’association sur webOS 6
+
+La version 0.1.6 corrige un échec de connexion sécurisée à Titan Manager avant l’affichage du code à 10 chiffres. Mettez Titan à jour sans le désinstaller. Fermez complètement Titan, rouvrez-le et choisissez **Sources → Titan Manager → Associer cet appareil**.
+
+Si un problème persiste, sélectionnez **Réessayer** directement dans la fenêtre. Si le code a expiré, choisissez **Nouveau code**. Pour signaler une panne, indiquez seulement la ligne de diagnostic qui contient **TM-**. Ne partagez aucun code numérique, lien personnel ou identifiant.
 
 ### Recevoir une playlist avec Titan Manager
 
@@ -20,7 +26,7 @@ Les commandes et les comptes rendus sont chiffrés entre le panel et la TV. Seul
 
 ### Retrouver la bibliothèque
 
-Après une mise à jour depuis la version 0.1.4, la playlist locale et ses favoris restent disponibles si les données de l’application ont été conservées. Les versions antérieures à la 0.1.4 nécessitent un nouvel import.
+Après une mise à jour depuis la version 0.1.4 ou 0.1.5, la playlist locale et ses favoris restent disponibles si les données de l’application ont été conservées. Les versions antérieures à la 0.1.4 nécessitent un nouvel import.
 
 Si vous avez reçu une playlist, ouvrez **Sources → Choisir une playlist** pour passer d’une bibliothèque à l’autre. Chaque liste garde son catalogue et ses favoris. Une saisie manuelle remplace uniquement la playlist locale.
 
@@ -71,7 +77,7 @@ Si Titan reste bloqué, attendez dix secondes et notez le dernier élément visi
 https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json
 ```
 
-[Paquet IPK de la version 0.1.5](https://github.com/oxmaka/titan-lg/releases/download/v0.1.5/fr.oxmaka.titaniptv_0.1.5_all.ipk)
+[Paquet IPK de la version 0.1.6](https://github.com/oxmaka/titan-lg/releases/download/v0.1.6/fr.oxmaka.titaniptv_0.1.6_all.ipk)
 
 ## Premier essai
 
@@ -84,12 +90,12 @@ https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json
 
 Lors de la connexion par code, Titan transmet l’identifiant d’installation au service d’activation. Le fournisseur peut associer le compte à la TV. Les échanges HTTP circulent en clair. N’utilisez que des sources de confiance et ne partagez ni code, ni URL privée, ni identifiants dans un rapport de test.
 
-Les essais automatisés sur PC utilisent un catalogue fictif et simulent le service webOS. La validation sur téléviseur et sur les flux réels reste à effectuer.
+Les essais automatisés sur PC utilisent un catalogue fictif et simulent le service webOS. La création et la suppression d’un code temporaire ont aussi été testées avec le service extrait du paquet, sous Node.js 8.12.0, sur le vrai panel. La validation sur téléviseur reste à effectuer.
 
 ## Vérification du paquet
 
 L’empreinte SHA-256 du paquet est également renseignée dans le catalogue.
 
 ```text
-e4295c6bdb17cfeb4bb51672758ad6a0e58a977eabe0799477f432161c76d0c2
+5e509cb72e73e143371a1ecc937a2eb4604a2cc17868cf2dc5980b99107102d9
 ```

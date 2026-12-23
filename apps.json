@@ -14,19 +14,19 @@
         "id": "fr.oxmaka.titaniptv",
         "title": "Titan IPTV",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/45c9d8b46a0d8f7451a08b3f8969aea0965d37c7/icon.png",
-        "version": "0.1.5",
+        "version": "0.1.6",
         "type": "web",
-        "appDescription": "Essai 0.1.5 pour LG webOS 6. Recevez vos playlists avec Titan Manager et choisissez votre bibliothèque dans Sources. Chaque playlist garde ses favoris. Aucun contenu fourni.",
+        "appDescription": "Essai 0.1.6 pour LG webOS 6. Correction de la connexion à Titan Manager avant la création du code. Diagnostic et nouvelle tentative sur place. Aucun contenu fourni.",
         "sourceUrl": "https://github.com/oxmaka/titan-lg",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/v0.1.5/fr.oxmaka.titaniptv_0.1.5_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/v0.1.6/fr.oxmaka.titaniptv_0.1.6_all.ipk",
         "ipkHash": {
-          "sha256": "e4295c6bdb17cfeb4bb51672758ad6a0e58a977eabe0799477f432161c76d0c2"
+          "sha256": "5e509cb72e73e143371a1ecc937a2eb4604a2cc17868cf2dc5980b99107102d9"
         },
-        "ipkSize": 357044
+        "ipkSize": 358008
       },
       "pool": "main",
-      "shortDescription": "Essai 0.1.5 pour LG webOS 6. Recevez vos playlists avec Titan Manager et choisissez votre bibliothèque dans Sources. Chaque playlist garde ses favoris. Aucun contenu fourni."
+      "shortDescription": "Essai 0.1.6 pour LG webOS 6. Correction de la connexion à Titan Manager avant la création du code. Diagnostic et nouvelle tentative sur place. Aucun contenu fourni."
     }
   ]
 }
