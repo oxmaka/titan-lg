@@ -14,19 +14,19 @@
         "id": "fr.oxmaka.titaniptv",
         "title": "Titan IPTV",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/45c9d8b46a0d8f7451a08b3f8969aea0965d37c7/icon.png",
-        "version": "0.1.6",
+        "version": "0.1.7",
         "type": "web",
-        "appDescription": "Essai 0.1.6 pour LG webOS 6. Correction de la connexion à Titan Manager avant la création du code. Diagnostic et nouvelle tentative sur place. Aucun contenu fourni.",
+        "appDescription": "Version 0.1.7 pour webOS 6. Sélection personnelle, liste à regarder, calendrier TVmaze, alertes dans le lecteur et langues. Aucun abonnement fourni.",
         "sourceUrl": "https://github.com/oxmaka/titan-lg",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/v0.1.6/fr.oxmaka.titaniptv_0.1.6_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/v0.1.7/fr.oxmaka.titaniptv_0.1.7_all.ipk",
         "ipkHash": {
-          "sha256": "5e509cb72e73e143371a1ecc937a2eb4604a2cc17868cf2dc5980b99107102d9"
+          "sha256": "0b7dff6e2e294ffb0be98c061c893145f899e20e63fa3f5acf93267795eca7a6"
         },
-        "ipkSize": 358008
+        "ipkSize": 367858
       },
       "pool": "main",
-      "shortDescription": "Essai 0.1.6 pour LG webOS 6. Correction de la connexion à Titan Manager avant la création du code. Diagnostic et nouvelle tentative sur place. Aucun contenu fourni."
+      "shortDescription": "Version 0.1.7 pour webOS 6. Sélection personnelle, liste à regarder, calendrier TVmaze, alertes dans le lecteur et langues. Aucun abonnement fourni."
     }
   ]
 }
