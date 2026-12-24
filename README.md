@@ -1,16 +1,41 @@
 # Titan IPTV pour LG webOS
 
-Version d’essai **0.1.6** conçue pour webOS TV 6.x. Lecteur indépendant, sans abonnement ni playlist intégrés. Ce dépôt distribue le paquet d’essai et son catalogue Homebrew Channel.
+## Titan IPTV 0.1.7 pour LG
 
-## Mise à jour vers la version 0.1.6
+Ouvrez **Homebrew Channel → Titan IPTV → Update** dans le catalogue habituel. Gardez le dépôt existant et conservez l’ancienne installation. Si nécessaire, fermez puis relancez Homebrew Channel après quelques minutes. Vérifiez la version **0.1.7** avant de choisir **Launch**.
 
-Si Titan est déjà installé, ouvrez **Homebrew Channel → Titan IPTV → Update**. Vérifiez la version **0.1.6** avant de choisir **Launch**. Si la version précédente reste affichée, fermez Homebrew Channel et rouvrez-le quelques minutes plus tard. Conservez le dépôt existant.
+[IPK de mise à jour](https://github.com/oxmaka/titan-lg/releases/download/v0.1.7/fr.oxmaka.titaniptv_0.1.7_all.ipk) · [Catalogue](https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json)
 
-### Correction de l’association sur webOS 6
+Depuis le menu latéral, ouvrez **Votre espace**. Ajoutez un titre directement sur sa fiche. En lecture locale, **CC +** permet de rechercher ou d’ouvrir des sous-titres par lien HTTPS. **REC** lance une courte capture du direct après confirmation.
 
-La version 0.1.6 corrige un échec de connexion sécurisée à Titan Manager avant l’affichage du code à 10 chiffres. Mettez Titan à jour sans le désinstaller. Fermez complètement Titan, rouvrez-le et choisissez **Sources → Titan Manager → Associer cet appareil**.
+La capture expérimentale sur LG s’arrête à 115 secondes ou environ 32 Mio, selon la première limite atteinte. Elle requiert un flux MPEG-TS direct, sans redirection. Elle est enregistrée dans le stockage local de l’application, sous réserve d’espace disponible. Utilisez **Votre espace → Enregistrements** pour la retrouver ou la supprimer. La lecture du fichier capturé reste à vérifier sur votre modèle.
 
-Si un problème persiste, sélectionnez **Réessayer** directement dans la fenêtre. Si le code a expiré, choisissez **Nouveau code**. Pour signaler une panne, indiquez seulement la ligne de diagnostic qui contient **TM-**. Ne partagez aucun code numérique, lien personnel ou identifiant.
+## Ce que vous pouvez essayer
+
+- **Pour vous** s’appuie sur les favoris, les lectures et la liste personnelle. La sélection privilégie les genres ou catégories que vous consultez. En l’absence d’historique, elle présente les ajouts récents. Les calculs se font sur l’appareil.
+- **À regarder plus tard** permet de conserver films et séries indépendamment des favoris.
+- **Calendrier des séries** affiche les dates de diffusion connues. Dans une fiche série, choisissez **Suivre sur TVmaze**, vérifiez le titre avant envoi et sélectionnez la bonne série. Le titre saisi puis le numéro de série TVmaze servent à interroger ce service. Aucun identifiant de playlist n’est nécessaire. Suivi limité à 12 séries.
+- **Nouveaux épisodes** regroupe les diffusions survenues depuis le dernier relevé. Une alerte s’affiche dans le lecteur à la prochaine actualisation. Actualisez le calendrier à la demande. Vous ne recevrez pas de notification système avec l’application fermée. Une diffusion annoncée ne garantit pas la disponibilité chez votre fournisseur. Données de [TVmaze](https://www.tvmaze.com/api), sous [licence CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/), dates adaptées à l’heure locale.
+- **Générique automatique** mémorise le début et la fin en secondes sur la fiche d’une série. Exemple pour un générique de 10 à 55 secondes, saisissez 10 puis 55. Ce passage sera sauté pendant la lecture locale des épisodes compatibles. Si les génériques changent de place, modifiez le repère ou désactivez-le. Le lecteur ne réalise pas d’analyse visuelle de la vidéo.
+- **Masquer les doublons** conserve la première version d’un même titre de même type et année dans le catalogue affiché. Des flux différents ou des homonymes peuvent être regroupés. **Restaurer les doublons** les réaffiche. Aucune suppression chez le fournisseur.
+- **Sous-titres externes** accepte des fichiers SRT et WebVTT UTF-8. Utilisez un lien HTTPS direct ou une recherche par titre dans votre propre catalogue JSON. Le fichier du catalogue est téléchargé et la recherche s’effectue localement. Utilisez uniquement des sources de confiance et des sous-titres que vous êtes autorisé à employer. Aucun annuaire payant ni identifiant tiers n’est intégré.
+- **Enregistrements** concerne les directs MPEG-TS accessibles en clair pour lesquels vous avez explicitement le droit d’enregistrer. Une deuxième connexion peut être utilisée. Confirmez avant la capture, gardez l’application ouverte et assurez-vous d’avoir suffisamment d’espace libre. Les flux HLS, les flux protégés et l’enregistrement programmé ne sont pas pris en charge. La lecture dépend des codecs de l’appareil.
+- **Langue** permet de choisir français, anglais ou espagnol pour la navigation et les principales commandes. Certains écrans, dialogues et diagnostics restent en français. Le lecteur ne traduit pas les contenus des fournisseurs.
+
+### Format du catalogue de sous-titres
+
+Dans **Votre espace → Catalogue de sous-titres**, indiquez l’adresse HTTPS d’un fichier suivant ce modèle. Les liens ci-dessous sont fictifs. Chaque entrée associe un titre, une langue et un lien direct vers un fichier.
+
+~~~json
+[
+  { "title": "Voyage S01E01", "lang": "fr", "url": "https://example.test/voyage-fr.vtt" },
+  { "title": "Voyage S01E01", "lang": "es", "url": "https://example.test/voyage-es.srt" }
+]
+~~~
+
+### Retour de test
+
+Indiquez le modèle, la version du système, celle de l’application et les étapes pour reproduire le problème. Ne publiez aucun mot de passe, code d’accès, URL de playlist, sauvegarde ou capture contenant ces informations.
 
 ### Recevoir une playlist avec Titan Manager
 
@@ -77,7 +102,7 @@ Si Titan reste bloqué, attendez dix secondes et notez le dernier élément visi
 https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json
 ```
 
-[Paquet IPK de la version 0.1.6](https://github.com/oxmaka/titan-lg/releases/download/v0.1.6/fr.oxmaka.titaniptv_0.1.6_all.ipk)
+[Paquet IPK de la version 0.1.7](https://github.com/oxmaka/titan-lg/releases/download/v0.1.7/fr.oxmaka.titaniptv_0.1.7_all.ipk)
 
 ## Premier essai
 
@@ -90,12 +115,13 @@ https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json
 
 Lors de la connexion par code, Titan transmet l’identifiant d’installation au service d’activation. Le fournisseur peut associer le compte à la TV. Les échanges HTTP circulent en clair. N’utilisez que des sources de confiance et ne partagez ni code, ni URL privée, ni identifiants dans un rapport de test.
 
-Les essais automatisés sur PC utilisent un catalogue fictif et simulent le service webOS. La création et la suppression d’un code temporaire ont aussi été testées avec le service extrait du paquet, sous Node.js 8.12.0, sur le vrai panel. La validation sur téléviseur reste à effectuer.
+Les essais de cette version sur PC utilisent des données fictives. Les téléviseurs physiques restent à valider.
+
 
 ## Vérification du paquet
 
-L’empreinte SHA-256 du paquet est également renseignée dans le catalogue.
+SHA-256
 
-```text
-5e509cb72e73e143371a1ecc937a2eb4604a2cc17868cf2dc5980b99107102d9
-```
+~~~text
+0b7dff6e2e294ffb0be98c061c893145f899e20e63fa3f5acf93267795eca7a6
+~~~
