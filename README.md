@@ -2,17 +2,17 @@
 
 Dans Homebrew Channel, le [catalogue de Titan IPTV](https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json) propose deux applications indépendantes. Si ce catalogue est déjà configuré, actualisez la liste ou relancez Homebrew Channel.
 
-## Ox Stream 0.5.0 pour LG
+## Ox Stream 0.5.1 pour LG
 
 Dans **Homebrew Channel → Ox Stream**, choisissez **Update** puis **Launch**. Conservez l’installation existante pour garder vos favoris et votre historique.
 
-À gauche d’**Accueil**, choisissez **French Stream**, **Ratflix**, **Watchill**, **Ravpaz** ou **Pyroula Plus**. La sélection de Watchill est complétée par les fiches et la recherche TMDB via Ratflix. Ravpaz regroupe films et séries dans **Catalogue**. Si plusieurs titres sont proposés lors de la lecture, vérifiez le type et l’année.
+Sur les fiches **Watchill**, **Ravpaz** et **Pyroula Plus**, choisissez **Sur French Stream**. Ox Stream propose le film ou les saisons disponibles sur French Stream sans ouvrir Fluxora. Vérifiez le titre, choisissez la saison puis l’épisode et appuyez sur **OK**. Utilisez **Modifier** si le titre recherché diffère.
 
-Les trois nouveaux catalogues et Ratflix utilisent le lecteur indépendant **Fluxora** dans Ox Stream. La présence d’une fiche ne garantit pas la disponibilité de la vidéo sur ce lecteur. French Stream garde le lecteur TV et Vidzy.
+Le lecteur TV démarre en plein écran et peut basculer vers Vidzy en cas d’échec. Ces trois catalogues servent à découvrir les titres. La disponibilité dépend de French Stream. Sur **Ratflix**, vous pouvez choisir entre **Sur French Stream** et **Lecture via Fluxora**.
 
 Pour viser une petite croix de fermeture dans Vidzy, placez le pointeur en haut au centre, sélectionnez **Loupe ×3**, puis cliquez sur la zone à agrandir. Cliquez sur la croix si elle existe. **Retour** rétablit la taille normale.
 
-[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v0.5.0)
+[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v0.5.1)
 
 ## Titan IPTV 0.1.7 pour LG
 

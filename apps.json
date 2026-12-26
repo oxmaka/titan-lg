@@ -36,19 +36,19 @@
         "id": "fr.oxmaka.frenchstream",
         "title": "Ox Stream",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/e60183afa762cda9a3a674a413a624611d4e1fba/frenchstream.png",
-        "version": "0.5.0",
+        "version": "0.5.1",
         "type": "web",
-        "appDescription": "Cinq catalogues dans Ox Stream. Watchill, Ravpaz et Pyroula Plus rejoignent French Stream et Ratflix. Favoris communs et lecture intégrée selon disponibilité.",
-        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v0.5.0",
+        "appDescription": "Depuis Watchill, Ravpaz et Pyroula Plus, retrouvez un film ou une saison sur French Stream et ouvrez le lecteur TV sans passer par Fluxora.",
+        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v0.5.1",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/oxstream-v0.5.0/fr.oxmaka.frenchstream_0.5.0_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/oxstream-v0.5.1/fr.oxmaka.frenchstream_0.5.1_all.ipk",
         "ipkHash": {
-          "sha256": "444b676483665a6311f50bfc2b067bd866df812fabf52897393d748cd1c058f7"
+          "sha256": "6ebc58780df5e88db425cd5b4164e65f35897fac793aac9103b1ccc880ace8ce"
         },
-        "ipkSize": 45318
+        "ipkSize": 46564
       },
       "pool": "main",
-      "shortDescription": "Cinq catalogues dans Ox Stream. Watchill, Ravpaz et Pyroula Plus rejoignent French Stream et Ratflix. Favoris communs et lecture intégrée selon disponibilité."
+      "shortDescription": "Depuis Watchill, Ravpaz et Pyroula Plus, retrouvez un film ou une saison sur French Stream et ouvrez le lecteur TV sans passer par Fluxora."
     }
   ]
 }
