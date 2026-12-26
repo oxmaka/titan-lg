@@ -2,11 +2,11 @@
 
 Dans Homebrew Channel, le [catalogue de Titan IPTV](https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json) propose deux applications indépendantes. Si ce catalogue est déjà configuré, actualisez la liste ou relancez Homebrew Channel.
 
-## French Stream 0.3.0 pour LG
+## French Stream 0.3.1 pour LG
 
-Sélectionnez **French Stream → Update → Launch** ou **Install** pour une première installation. Sur une fiche, choisissez **Épisodes** ou **Lecture**. Utilisez les flèches pour sélectionner une version puis appuyez sur **OK**. Le lecteur TV propose pause, sauts de dix secondes et reprise locale pour les sources compatibles. **Lecteur du site** reste disponible en secours. La lecture HLS reste à vérifier sur votre modèle.
+Sélectionnez **French Stream → Update → Launch** ou **Install** pour une première installation. Sur une fiche, choisissez **Épisodes** ou **Lecture**. Si la TV refuse le flux au démarrage (L4), le lecteur Vidzy s’ouvre sur la même version. Pour y accéder directement depuis le premier épisode, appuyez sur **Haut → OK**. Le lecteur TV conserve ses propres commandes et positions de reprise. La lecture reste à vérifier sur votre modèle.
 
-[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/frenchstream-v0.3.0)
+[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/frenchstream-v0.3.1)
 
 ## Titan IPTV 0.1.7 pour LG
 
