@@ -2,7 +2,7 @@
 
 Dans Homebrew Channel, le [catalogue de Titan IPTV](https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json) propose deux applications indépendantes. Si ce catalogue est déjà configuré, actualisez la liste ou relancez Homebrew Channel.
 
-## Ox Stream 0.5.1 pour LG
+## Ox Stream 0.5.2 pour LG
 
 Dans **Homebrew Channel → Ox Stream**, choisissez **Update** puis **Launch**. Conservez l’installation existante pour garder vos favoris et votre historique.
 
@@ -10,9 +10,9 @@ Sur les fiches **Watchill**, **Ravpaz** et **Pyroula Plus**, choisissez **Sur Fr
 
 Le lecteur TV démarre en plein écran et peut basculer vers Vidzy en cas d’échec. Ces trois catalogues servent à découvrir les titres. La disponibilité dépend de French Stream. Sur **Ratflix**, vous pouvez choisir entre **Sur French Stream** et **Lecture via Fluxora**.
 
-Pour viser une petite croix de fermeture dans Vidzy, placez le pointeur en haut au centre, sélectionnez **Loupe ×3**, puis cliquez sur la zone à agrandir. Cliquez sur la croix si elle existe. **Retour** rétablit la taille normale.
+**Télécommande sans pointeur** — Dans Vidzy, appuyez sur **↑**, puis **Activer le pointeur**. Acceptez la demande de la TV si elle apparaît. Visez la croix avec les flèches, relâchez-les et appuyez sur **OK** pour un clic. **Retour** annule. Ce mode expérimental dépend du modèle et du logiciel LG. En cas de refus, choisissez **Réessayer le lecteur TV**. La loupe reste accessible avec une souris ou une Magic Remote.
 
-[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v0.5.1)
+[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v0.5.2)
 
 ## Titan IPTV 0.1.7 pour LG
 
