@@ -2,11 +2,13 @@
 
 Dans Homebrew Channel, le [catalogue de Titan IPTV](https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json) propose deux applications indépendantes. Si ce catalogue est déjà configuré, actualisez la liste ou relancez Homebrew Channel.
 
-## French Stream 0.3.2 pour LG
+## Ox Stream 0.4.0 pour LG
 
-Sélectionnez **French Stream → Update → Launch** ou **Install** pour une première installation. Le lecteur Vidzy intégré remplit désormais l’écran, y compris après une erreur L4. La barre de French Stream disparaît après environ deux secondes. Placez le pointeur en haut de l’écran pour la rappeler. La touche **Retour** revient au choix de l’épisode. Vidzy conserve ses propres commandes et publicités.
+French Stream devient **Ox Stream**. Utilisez **Update** sur l’installation existante pour conserver vos données. Choisissez **French Stream** ou **Ratflix** à gauche du bouton Accueil. La lecture se fait dans l’application. Les fiches Ratflix utilisent le lecteur intégré Fluxora. La disponibilité des vidéos dépend du fournisseur et de la TV.
 
-[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/frenchstream-v0.3.2)
+Pour viser une petite croix de fermeture dans Vidzy, placez le pointeur en haut au centre, sélectionnez **Loupe ×3**, puis cliquez sur la zone à agrandir. Cliquez sur la croix si elle existe. **Retour** rétablit la taille normale.
+
+[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v0.4.0)
 
 ## Titan IPTV 0.1.7 pour LG
 

@@ -30,25 +30,25 @@
     },
     {
       "id": "fr.oxmaka.frenchstream",
-      "title": "French Stream",
+      "title": "Ox Stream",
       "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/e60183afa762cda9a3a674a413a624611d4e1fba/frenchstream.png",
       "manifest": {
         "id": "fr.oxmaka.frenchstream",
-        "title": "French Stream",
+        "title": "Ox Stream",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/e60183afa762cda9a3a674a413a624611d4e1fba/frenchstream.png",
-        "version": "0.3.2",
+        "version": "0.4.0",
         "type": "web",
-        "appDescription": "Plein écran automatique pour le lecteur Vidzy intégré. La barre de commandes se masque et revient avec le pointeur en haut de l’écran.",
-        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/frenchstream-v0.3.2",
+        "appDescription": "Anciennement French Stream. Deux catalogues, French Stream et Ratflix, lecture intégrée via Vidzy ou Fluxora, favoris communs et loupe pour la Magic Remote.",
+        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v0.4.0",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/frenchstream-v0.3.2/fr.oxmaka.frenchstream_0.3.2_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/oxstream-v0.4.0/fr.oxmaka.frenchstream_0.4.0_all.ipk",
         "ipkHash": {
-          "sha256": "918612a840206cfce9b03b43f6f2d62084e7e51e6d50b4eca2125a79c60c476e"
+          "sha256": "7d5e188847029cbe7f7f3f24774b23a8fe41dabd1d84f15034bb8acff54376af"
         },
-        "ipkSize": 38228
+        "ipkSize": 41430
       },
       "pool": "main",
-      "shortDescription": "Plein écran automatique pour le lecteur Vidzy intégré. La barre de commandes se masque et revient avec le pointeur en haut de l’écran."
+      "shortDescription": "Anciennement French Stream. Deux catalogues, French Stream et Ratflix, lecture intégrée via Vidzy ou Fluxora, favoris communs et loupe pour la Magic Remote."
     }
   ]
 }
