@@ -2,17 +2,18 @@
 
 Dans Homebrew Channel, le [catalogue de Titan IPTV](https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json) propose deux applications indépendantes. Si ce catalogue est déjà configuré, actualisez la liste ou relancez Homebrew Channel.
 
-## Ox Stream 1.0.0 pour LG
+## Ox Stream 1.1.0 pour LG
 
-Dans **Homebrew Channel → Ox Stream**, choisissez **Update**, puis **Launch**. La version 1.0.0 remplace les anciennes sources. Les favoris et l’historique repartent de zéro dans un espace distinct.
+Dans **Homebrew Channel → Ox Stream**, choisissez **Update**, puis **Launch**. Les favoris et l’historique de la version 1.0.0 sont conservés.
 
-**Films, séries et animés** — Sélectionnez un titre et appuyez sur **OK**. Pour une série, choisissez la saison et l’épisode. Ox Stream ouvre en plein écran le lecteur qui annonce une VF. Sans VF confirmée, la liste des lecteurs s’affiche avant la lecture. Si plusieurs pistes sont annoncées, la langue effective dépend du lecteur.
+**TV sans M3U** — Ouvrez **TV** pour charger le catalogue d’[Elahmad](https://www.elahmad.ru/tv/mobile-live-stream/?id=arabic). La rubrique France présente en premier France 24 en français quand elle est disponible. Les autres rubriques viennent du menu du site. Vavoo reste indisponible. L’import M3U reste facultatif.
 
-**Télécommande** — Sur un épisode, appuyez sur **→** pour choisir un lecteur. Pendant la lecture, **Retour** affiche les autres lecteurs et **↑** ouvre les options de la télécommande. Le pointeur expérimental nécessite l’autorisation de la TV et dépend du modèle.
+- Depuis la première chaîne, appuyez sur **↑**, puis **OK** pour ouvrir **Pays et rubriques**. Utilisez **← →** depuis la liste pour passer directement à la rubrique voisine.
+- Choisissez une chaîne avec **OK**. Utilisez **↑ ↓** pour zapper et **← →** pour changer de lecteur lorsqu’il en existe plusieurs. **OK** ouvre les options et **Retour** revient à la liste.
 
-**TV** — Aucune chaîne n’est préinstallée. Si vous avez une liste M3U dans Reezn, ouvrez **TV → Ouvrir ma liste Reezn** et saisissez son adresse HTTPS. Les chaînes françaises apparaissent en premier. Changez de groupe avec **← →** et de chaîne avec **↑ ↓**. La liste reste disponible pour la session.
+**Films et séries** — Sur webOS 6, Ox Stream privilégie VixSrc pour éviter l’erreur 81876 de Frembed. La nouvelle intégration transmet l’origine de la page et demande le français en priorité. La piste disponible dépend du lecteur. Sur un épisode, appuyez sur **→** pour choisir le lecteur. Pendant la lecture, **Retour** permet d’en changer.
 
-[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v1.0.0)
+[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v1.1.0)
 
 ## Titan IPTV 0.1.7 pour LG
 

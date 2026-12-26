@@ -36,19 +36,19 @@
         "id": "fr.oxmaka.frenchstream",
         "title": "Ox Stream",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/e60183afa762cda9a3a674a413a624611d4e1fba/frenchstream.png",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "type": "web",
-        "appDescription": "Films, séries et animés en plein écran. VF prioritaire et choix du lecteur. TV avec votre liste M3U, France en tête. Aucune chaîne fournie.",
-        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v1.0.0",
+        "appDescription": "TV Elahmad sans liste M3U, France en premier. VixSrc avec préférence française sur webOS 6. Films, séries et animés.",
+        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v1.1.0",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/oxstream-v1.0.0/fr.oxmaka.frenchstream_1.0.0_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/oxstream-v1.1.0/fr.oxmaka.frenchstream_1.1.0_all.ipk",
         "ipkHash": {
-          "sha256": "71862eabaed58f9e88b19ae8f8d3d9fa422a00c2a0690128523b9ba0be4ffaf6"
+          "sha256": "3dd2786659dbd0c97e2f3644c21307fb2db6a99c5273d388c596d9b37d515cd2"
         },
-        "ipkSize": 74366
+        "ipkSize": 78740
       },
       "pool": "main",
-      "shortDescription": "Films, séries et animés en plein écran. VF prioritaire et choix du lecteur. TV avec votre liste M3U, France en tête. Aucune chaîne fournie."
+      "shortDescription": "TV Elahmad sans liste M3U, France en premier. VixSrc avec préférence française sur webOS 6. Films, séries et animés."
     }
   ]
 }
