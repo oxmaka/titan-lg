@@ -1,4 +1,12 @@
-# Titan IPTV pour LG webOS
+# Applications pour LG webOS
+
+Dans Homebrew Channel, le [catalogue de Titan IPTV](https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json) propose deux applications indépendantes. Si ce catalogue est déjà configuré, actualisez la liste ou relancez Homebrew Channel.
+
+## French Stream 0.1.0 pour LG
+
+Sélectionnez **French Stream → Install → Launch**. Vérifiez le domaine affiché et choisissez **Ouvrir**. Si un lecteur ne fonctionne pas, revenez au menu avec **Retour** et choisissez **Navigateur LG**. Ce lanceur indépendant ouvre un site externe. La lecture reste à vérifier sur votre téléviseur.
+
+[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/frenchstream-v0.1.0)
 
 ## Titan IPTV 0.1.7 pour LG
 

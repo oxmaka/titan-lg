@@ -1,9 +1,9 @@
 {
   "paging": {
     "page": 1,
-    "count": 1,
+    "count": 2,
     "maxPage": 1,
-    "itemsTotal": 1
+    "itemsTotal": 2
   },
   "packages": [
     {
@@ -27,6 +27,28 @@
       },
       "pool": "main",
       "shortDescription": "Version 0.1.7 pour webOS 6. Sélection personnelle, liste à regarder, calendrier TVmaze, alertes dans le lecteur et langues. Aucun abonnement fourni."
+    },
+    {
+      "id": "fr.oxmaka.frenchstream",
+      "title": "French Stream",
+      "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/e60183afa762cda9a3a674a413a624611d4e1fba/frenchstream.png",
+      "manifest": {
+        "id": "fr.oxmaka.frenchstream",
+        "title": "French Stream",
+        "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/e60183afa762cda9a3a674a413a624611d4e1fba/frenchstream.png",
+        "version": "0.1.0",
+        "type": "web",
+        "appDescription": "Lanceur indépendant pour webOS 6. Ouvrez le site dans l’application ou dans le navigateur LG. Version d’essai, aucun contenu fourni.",
+        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/frenchstream-v0.1.0",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/frenchstream-v0.1.0/fr.oxmaka.frenchstream_0.1.0_all.ipk",
+        "ipkHash": {
+          "sha256": "26caf536443ec8b5dd34894f3a5f435d2eeab740adc4ea8852b54ce6340a45af"
+        },
+        "ipkSize": 19926
+      },
+      "pool": "main",
+      "shortDescription": "Lanceur indépendant pour webOS 6. Ouvrez le site dans l’application ou dans le navigateur LG. Version d’essai, aucun contenu fourni."
     }
   ]
 }
