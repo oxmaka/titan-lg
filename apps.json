@@ -36,19 +36,19 @@
         "id": "fr.oxmaka.frenchstream",
         "title": "Ox Stream",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/e60183afa762cda9a3a674a413a624611d4e1fba/frenchstream.png",
-        "version": "1.2.0",
+        "version": "1.2.1",
         "type": "web",
-        "appDescription": "Films et séries · Vérification du catalogue VixSrc et mode standard sur confirmation. TV Elahmad sans M3U, France en premier.",
-        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v1.2.0",
+        "appDescription": "VixSrc · Correction du lecteur miniature sur les anciennes LG. Plein écran, réglage de la taille et relance manuelle. TV Elahmad inchangée.",
+        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v1.2.1",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/oxstream-v1.2.0/fr.oxmaka.frenchstream_1.2.0_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/oxstream-v1.2.1/fr.oxmaka.frenchstream_1.2.1_all.ipk",
         "ipkHash": {
-          "sha256": "098bd4b3d92393212eeea4e7e08649f74dc573a037542913b3adf544cae32d13"
+          "sha256": "4509bbb431d09c4946931f4a6817b7652876bf9b0be73d9813c3577fe3f93008"
         },
-        "ipkSize": 82204
+        "ipkSize": 82952
       },
       "pool": "main",
-      "shortDescription": "Films et séries · Vérification du catalogue VixSrc et mode standard sur confirmation. TV Elahmad sans M3U, France en premier."
+      "shortDescription": "VixSrc · Correction du lecteur miniature sur les anciennes LG. Plein écran, réglage de la taille et relance manuelle. TV Elahmad inchangée."
     }
   ]
 }

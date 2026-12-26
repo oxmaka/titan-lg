@@ -2,19 +2,17 @@
 
 Dans Homebrew Channel, le [catalogue de Titan IPTV](https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json) propose deux applications indépendantes. Si ce catalogue est déjà configuré, actualisez la liste ou relancez Homebrew Channel.
 
-## Ox Stream 1.2.0 pour LG
+## Ox Stream 1.2.1 pour LG
 
-Dans **Homebrew Channel → Ox Stream**, choisissez **Update**, puis **Launch**. Les favoris et l’historique de la version 1.1.0 sont conservés.
+Dans **Homebrew Channel → Ox Stream**, choisissez **Update**, puis **Launch**. Les favoris et l’historique sont conservés.
 
-**Films et séries** — Sur webOS 6, sélectionnez **VixSrc**. Ox Stream vérifie la présence du film ou de l’épisode dans le catalogue du lecteur. En cas d’absence, les autres lecteurs restent accessibles. Une fiche présente au catalogue ne garantit ni la disponibilité de la vidéo ni celle de la piste française.
+**Affichage VixSrc** — Sur les anciens modèles LG concernés par le lecteur miniature en haut à gauche, Ox Stream agrandit et centre l’image automatiquement. Appuyez sur **OK** pour afficher les options. Sélectionnez **Taille**, puis appuyez sur **OK** pour passer de **Plein écran** à **Cadre entier** ou **Sans zoom**. Utilisez **Cadre entier** si les commandes sur les côtés sont coupées.
 
-**Mode standard de VixSrc** — Ce mode peut afficher des publicités ou demander l’ouverture d’une fenêtre externe. Lisez l’avertissement, puis appuyez sur **→** et **OK** pour choisir **Activer pour cette lecture**. L’autorisation ne vaut que pour la lecture en cours. Refusez toute demande inattendue. **Annuler** reste sélectionné par défaut.
+**Si la lecture ne démarre pas** — Après 16 secondes sans progression, choisissez **Lecture manuelle** et appuyez sur **OK** une fois le lecteur chargé. **Relancer** recrée le lecteur avec le français demandé. **Langue auto** laisse le lecteur choisir sa piste, qui peut être dans une autre langue. **Lecteurs** permet de choisir une autre source.
 
-**Si l’écran reste noir** — Sans signal de lecture après 16 secondes, la barre propose **Réessayer** et **Retour aux lecteurs**. Appuyez sur **OK** pour rappeler les commandes, ou sur **Retour** pour quitter. En cas d’erreur 404 persistante, changez de lecteur.
+Le mode standard de VixSrc demande une confirmation pour chaque lecture et peut afficher des publicités ou demander l’ouverture d’une fenêtre externe. Refusez toute demande inattendue. Le catalogue TV Elahmad reste inchangé.
 
-**TV** — Le catalogue Elahmad s’ouvre toujours sans M3U, France en premier. Vavoo reste indisponible.
-
-[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v1.2.0)
+[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v1.2.1)
 
 ## Titan IPTV 0.1.7 pour LG
 
