@@ -2,17 +2,17 @@
 
 Dans Homebrew Channel, le [catalogue de Titan IPTV](https://raw.githubusercontent.com/oxmaka/titan-lg/main/apps.json) propose deux applications indépendantes. Si ce catalogue est déjà configuré, actualisez la liste ou relancez Homebrew Channel.
 
-## Ox Stream 0.5.2 pour LG
+## Ox Stream 1.0.0 pour LG
 
-Dans **Homebrew Channel → Ox Stream**, choisissez **Update** puis **Launch**. Conservez l’installation existante pour garder vos favoris et votre historique.
+Dans **Homebrew Channel → Ox Stream**, choisissez **Update**, puis **Launch**. La version 1.0.0 remplace les anciennes sources. Les favoris et l’historique repartent de zéro dans un espace distinct.
 
-Sur les fiches **Watchill**, **Ravpaz** et **Pyroula Plus**, choisissez **Sur French Stream**. Ox Stream propose le film ou les saisons disponibles sur French Stream sans ouvrir Fluxora. Vérifiez le titre, choisissez la saison puis l’épisode et appuyez sur **OK**. Utilisez **Modifier** si le titre recherché diffère.
+**Films, séries et animés** — Sélectionnez un titre et appuyez sur **OK**. Pour une série, choisissez la saison et l’épisode. Ox Stream ouvre en plein écran le lecteur qui annonce une VF. Sans VF confirmée, la liste des lecteurs s’affiche avant la lecture. Si plusieurs pistes sont annoncées, la langue effective dépend du lecteur.
 
-Le lecteur TV démarre en plein écran et peut basculer vers Vidzy en cas d’échec. Ces trois catalogues servent à découvrir les titres. La disponibilité dépend de French Stream. Sur **Ratflix**, vous pouvez choisir entre **Sur French Stream** et **Lecture via Fluxora**.
+**Télécommande** — Sur un épisode, appuyez sur **→** pour choisir un lecteur. Pendant la lecture, **Retour** affiche les autres lecteurs et **↑** ouvre les options de la télécommande. Le pointeur expérimental nécessite l’autorisation de la TV et dépend du modèle.
 
-**Télécommande sans pointeur** — Dans Vidzy, appuyez sur **↑**, puis **Activer le pointeur**. Acceptez la demande de la TV si elle apparaît. Visez la croix avec les flèches, relâchez-les et appuyez sur **OK** pour un clic. **Retour** annule. Ce mode expérimental dépend du modèle et du logiciel LG. En cas de refus, choisissez **Réessayer le lecteur TV**. La loupe reste accessible avec une souris ou une Magic Remote.
+**TV** — Aucune chaîne n’est préinstallée. Si vous avez une liste M3U dans Reezn, ouvrez **TV → Ouvrir ma liste Reezn** et saisissez son adresse HTTPS. Les chaînes françaises apparaissent en premier. Changez de groupe avec **← →** et de chaîne avec **↑ ↓**. La liste reste disponible pour la session.
 
-[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v0.5.2)
+[Notice et paquet d’essai](https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v1.0.0)
 
 ## Titan IPTV 0.1.7 pour LG
 

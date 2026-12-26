@@ -36,19 +36,19 @@
         "id": "fr.oxmaka.frenchstream",
         "title": "Ox Stream",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/e60183afa762cda9a3a674a413a624611d4e1fba/frenchstream.png",
-        "version": "0.5.2",
+        "version": "1.0.0",
         "type": "web",
-        "appDescription": "Dans Vidzy, appuyez sur la flèche haut pour activer le pointeur avec la télécommande. Mode expérimental soumis à la compatibilité et à l’autorisation de la TV.",
-        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v0.5.2",
+        "appDescription": "Films, séries et animés en plein écran. VF prioritaire et choix du lecteur. TV avec votre liste M3U, France en tête. Aucune chaîne fournie.",
+        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/oxstream-v1.0.0",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/oxstream-v0.5.2/fr.oxmaka.frenchstream_0.5.2_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/oxstream-v1.0.0/fr.oxmaka.frenchstream_1.0.0_all.ipk",
         "ipkHash": {
-          "sha256": "1d23e456fae1ec5a65976cf8d6566b0016678a90ed32cddfecd3d8f2ea270fed"
+          "sha256": "71862eabaed58f9e88b19ae8f8d3d9fa422a00c2a0690128523b9ba0be4ffaf6"
         },
-        "ipkSize": 80970
+        "ipkSize": 74366
       },
       "pool": "main",
-      "shortDescription": "Dans Vidzy, appuyez sur la flèche haut pour activer le pointeur avec la télécommande. Mode expérimental soumis à la compatibilité et à l’autorisation de la TV."
+      "shortDescription": "Films, séries et animés en plein écran. VF prioritaire et choix du lecteur. TV avec votre liste M3U, France en tête. Aucune chaîne fournie."
     }
   ]
 }
