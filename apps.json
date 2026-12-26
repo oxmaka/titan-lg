@@ -36,19 +36,19 @@
         "id": "fr.oxmaka.frenchstream",
         "title": "French Stream",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/e60183afa762cda9a3a674a413a624611d4e1fba/frenchstream.png",
-        "version": "0.3.1",
+        "version": "0.3.2",
         "type": "web",
-        "appDescription": "Lecture TV avec bascule vers le lecteur Vidzy si le flux direct échoue au démarrage. Choix de la langue, de l’épisode et du navigateur LG.",
-        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/frenchstream-v0.3.1",
+        "appDescription": "Plein écran automatique pour le lecteur Vidzy intégré. La barre de commandes se masque et revient avec le pointeur en haut de l’écran.",
+        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/frenchstream-v0.3.2",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/frenchstream-v0.3.1/fr.oxmaka.frenchstream_0.3.1_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/frenchstream-v0.3.2/fr.oxmaka.frenchstream_0.3.2_all.ipk",
         "ipkHash": {
-          "sha256": "d0a33748b2ccbd813ced292d47753802db2af6c672134304eef3dc3f72ea70e3"
+          "sha256": "918612a840206cfce9b03b43f6f2d62084e7e51e6d50b4eca2125a79c60c476e"
         },
-        "ipkSize": 38018
+        "ipkSize": 38228
       },
       "pool": "main",
-      "shortDescription": "Lecture TV avec bascule vers le lecteur Vidzy si le flux direct échoue au démarrage. Choix de la langue, de l’épisode et du navigateur LG."
+      "shortDescription": "Plein écran automatique pour le lecteur Vidzy intégré. La barre de commandes se masque et revient avec le pointeur en haut de l’écran."
     }
   ]
 }
