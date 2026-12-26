@@ -36,19 +36,19 @@
         "id": "fr.oxmaka.frenchstream",
         "title": "French Stream",
         "iconUri": "https://raw.githubusercontent.com/oxmaka/titan-lg/e60183afa762cda9a3a674a413a624611d4e1fba/frenchstream.png",
-        "version": "0.2.0",
+        "version": "0.3.0",
         "type": "web",
-        "appDescription": "Interface TV, affiches, fiches, genres, recherche, favoris et historique. Lecteur externe du site. Version de test pour webOS 6.",
-        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/frenchstream-v0.2.0",
+        "appDescription": "Lecteur TV intégré, sélection des épisodes et des versions disponibles, sauts de 10 secondes et reprise locale. Version de test pour webOS 6.",
+        "sourceUrl": "https://github.com/oxmaka/titan-lg/releases/tag/frenchstream-v0.3.0",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/frenchstream-v0.2.0/fr.oxmaka.frenchstream_0.2.0_all.ipk",
+        "ipkUrl": "https://github.com/oxmaka/titan-lg/releases/download/frenchstream-v0.3.0/fr.oxmaka.frenchstream_0.3.0_all.ipk",
         "ipkHash": {
-          "sha256": "753656b98daa1e3b5fe73bfed6b4a667d5964e3988d84b1188e344944cdf20a8"
+          "sha256": "367a780cefd2d3e656e1e7a1bdba15107b5c750a54f7b3a26736e5e3be29de45"
         },
-        "ipkSize": 32104
+        "ipkSize": 37230
       },
       "pool": "main",
-      "shortDescription": "Interface TV, affiches, fiches, genres, recherche, favoris et historique. Lecteur externe du site. Version de test pour webOS 6."
+      "shortDescription": "Lecteur TV intégré, sélection des épisodes et des versions disponibles, sauts de 10 secondes et reprise locale. Version de test pour webOS 6."
     }
   ]
 }
